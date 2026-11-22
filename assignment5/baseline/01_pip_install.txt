@@ -1,0 +1,11 @@
+$ pip install -r requirements.txt
+Requirement already satisfied: pytest in ./.venv/lib/python3.15/site-packages (from -r requirements.txt (line 1)) (9.2.0)
+Requirement already satisfied: colorama in ./.venv/lib/python3.15/site-packages (from -r requirements.txt (line 2)) (0.4.6)
+Requirement already satisfied: iniconfig>=2 in ./.venv/lib/python3.15/site-packages (from pytest->-r requirements.txt (line 1)) (2.3.1)
+Requirement already satisfied: packaging>=24 in ./.venv/lib/python3.15/site-packages (from pytest->-r requirements.txt (line 1)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.6 in ./.venv/lib/python3.15/site-packages (from pytest->-r requirements.txt (line 1)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in ./.venv/lib/python3.15/site-packages (from pytest->-r requirements.txt (line 1)) (2.21.0)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+exit=0
