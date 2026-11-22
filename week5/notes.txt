@@ -1,0 +1,23 @@
+   Task 2: read the code before running. Each if maps to a rule:
+   blocked → AC3, range/now → AC1, duration → AC2, loop → AC4, return True → AC5.
+   AI claimed it ran tests itself; not trusted until I run my own tests.
+   Saved as booking_v1.py.
+
+   Task 3: 25 unittest tests (slide table + now boundary, zero/reversed,
+day limits 0/1440, empty/multiple unsorted bookings, no mutation).
+assertIs used so only real True/False pass.
+Result of my run: 25 tests OK.
+
+    Task 4: introduced the faulty check (<= / >=) from the slide on purpose.
+3 touching tests failed → proves tests catch the bug.
+Cause: touching endpoints (660 <= 660) counted as overlap.
+Fix: strict comparisons < instead of <=. After fix: 25 tests OK.
+
+   Task 4: introduced the faulty check (<= / <=) on purpose.
+   3 tests failed: touching end, touching start, multiple unsorted no conflict.
+   Cause: <= treats a shared endpoint (660 <= 660) as overlap.
+   Left comparison breaks "touching end", right one breaks "touching start",
+   so both must be strict.
+   Fix: start < booked_end and booked_start < end. After fix: 25 tests OK.
+
+      After fix: python3 -m unittest test_booking -v → 25 tests OK.

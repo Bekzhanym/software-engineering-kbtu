@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "amount": 12.5,
+    "category": "food",
+    "date": "2026-10-03",
+    "description": "Обед в столовой"
+  },
+  {
+    "id": 2,
+    "amount": 3.2,
+    "category": "transport",
+    "date": "2026-10-05",
+    "description": "Автобус"
+  },
+  {
+    "id": 3,
+    "amount": 45.9,
+    "category": "books",
+    "date": "2026-10-18",
+    "description": "Учебник по алгоритмам"
+  },
+  {
+    "id": 4,
+    "amount": 8.1,
+    "category": "food",
+    "date": "2026-11-02",
+    "description": "Кофе и булочка"
+  }
+]
