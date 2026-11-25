@@ -1,0 +1,100 @@
+[
+ {
+  "test": "T1",
+  "start": "2026-12-09T12:00",
+  "duration": "60",
+  "blocked": false,
+  "result": "Available — Room B-204 is available from 2026-12-09 12:00 to 13:00. [code: AVAILABLE]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T2",
+  "start": "2026-12-09T11:00",
+  "duration": "60",
+  "blocked": false,
+  "result": "Unavailable — Overlaps booking BK-1 (2026-12-09 10:00–11:30). [code: OVERLAP]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T3",
+  "start": "2026-12-09T12:00",
+  "duration": "60",
+  "blocked": true,
+  "result": "Unavailable — Room B-204 is blocked and cannot be booked. [code: ROOM_BLOCKED]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T4",
+  "start": "2026-12-09T12:00",
+  "duration": "0",
+  "blocked": false,
+  "result": "Please fix the input — Duration must be a whole number of minutes from 1 to 120. [code: INVALID_DURATION]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T5",
+  "start": "2026-12-09T12:00",
+  "duration": "121",
+  "blocked": false,
+  "result": "Please fix the input — Duration must be a whole number of minutes from 1 to 120. [code: INVALID_DURATION]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T6",
+  "start": "2026-11-20T10:00",
+  "duration": "60",
+  "blocked": false,
+  "result": "Please fix the input — Start time must be in the future. [code: START_NOT_FUTURE]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T7",
+  "start": "2026-12-09T11:30",
+  "duration": "30",
+  "blocked": false,
+  "result": "Available — Room B-204 is available from 2026-12-09 11:30 to 12:00. [code: AVAILABLE]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T8",
+  "bookings_before": [
+   "BK-1\t2026-12-09 10:00\t2026-12-09 11:30\tRobotics Club (fictional)",
+   "BK-2\t2026-12-10 14:00\t2026-12-10 15:00\tStudy Group A (fictional)",
+   "BK-3\t2026-12-14 09:00\t2026-12-14 10:00\tGuest Lecture (fictional)"
+  ],
+  "bookings_after": [
+   "BK-1\t2026-12-09 10:00\t2026-12-09 11:30\tRobotics Club (fictional)",
+   "BK-2\t2026-12-10 14:00\t2026-12-10 15:00\tStudy Group A (fictional)",
+   "BK-3\t2026-12-14 09:00\t2026-12-14 10:00\tGuest Lecture (fictional)"
+  ],
+  "unchanged": true
+ },
+ {
+  "test": "XSS",
+  "start": "2026-12-09T12:00",
+  "duration": "<img src=x onerror=alert(1)>",
+  "blocked": false,
+  "result": "Please fix the input — Duration must be a whole number of minutes from 1 to 120. [code: INVALID_DURATION]",
+  "bookings_rows": 3
+ },
+ {
+  "xss_dialogs_fired": [],
+  "page_errors": []
+ },
+ {
+  "test": "T2-mobile",
+  "start": "2026-12-09T11:00",
+  "duration": "60",
+  "blocked": false,
+  "result": "Unavailable — Overlaps booking BK-1 (2026-12-09 10:00–11:30). [code: OVERLAP]",
+  "bookings_rows": 3
+ },
+ {
+  "test": "T7-mobile",
+  "start": "2026-12-09T11:30",
+  "duration": "30",
+  "blocked": false,
+  "result": "Available — Room B-204 is available from 2026-12-09 11:30 to 12:00. [code: AVAILABLE]",
+  "bookings_rows": 3
+ }
+]

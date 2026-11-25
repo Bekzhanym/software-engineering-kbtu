@@ -1,0 +1,35 @@
+Fixed clock: Wed Nov 25 2026 12:00:00 GMT+0500 (Kazakhstan Time)
+
+--- Shared tests (T1–T8) ---
+PASS  T1   free interval -> Available
+PASS  T2   overlap with BK-1 -> Unavailable
+PASS  T3   blocked room -> Unavailable
+PASS  T4   duration 0 -> error
+PASS  T5   duration 121 -> error
+PASS  T6   past start -> error
+PASS  T7   starts exactly when BK-1 ends (11:30) -> Available
+PASS  T8   bookings unchanged after T1–T7
+
+--- Extra unit tests ---
+PASS  U1   duration lower bound 1 -> Available
+PASS  U2   duration upper bound 120 -> Available
+PASS  U3   negative duration -> error
+PASS  U4   decimal duration 1.5 -> error
+PASS  U5   non-numeric duration -> error
+PASS  U6   empty duration -> error
+PASS  U7   impossible date 2026-02-30 -> error
+PASS  U8   empty start -> error
+PASS  U9   start == now -> error (not in the future)
+PASS  U10  start one minute after now -> Available
+PASS  U11  XSS string as duration -> error, payload not echoed
+PASS  U12  XSS string as start -> error
+PASS  U13  ends exactly when BK-1 starts (09:30–10:00) -> Available
+PASS  U14  interval containing BK-2 entirely -> Unavailable
+PASS  U15  rule order: blocked + overlap -> ROOM_BLOCKED
+PASS  U16  rule order: invalid duration + blocked -> INVALID_DURATION
+PASS  U17  scientific notation 1e2 -> error
+PASS  U18  parseLocalDateTime rejects 25:00
+PASS  U19  frozen bookings cannot be mutated
+
+Shared tests: 8/8 passed
+All tests:    27/27 passed, 0 failed
