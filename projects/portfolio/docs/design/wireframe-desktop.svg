@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="Arial, sans-serif" font-size="12">
+  <rect width="720" height="1000" fill="#fff" stroke="#999"/>
+  <!-- header -->
+  <rect x="0" y="0" width="720" height="36" fill="#f3f3f3" stroke="#999"/>
+  <text x="20" y="23" font-weight="bold">БМ.</text>
+  <text x="590" y="23" text-anchor="end" font-size="11">About · Experience · Projects · Skills · Education · Interests · Contact</text>
+  <rect x="610" y="9" width="96" height="18" rx="9" fill="none" stroke="#4169E1"/><text x="620" y="22">ҚАЗ РУС ENG</text>
+  <!-- hero -->
+  <rect x="40" y="70" width="330" height="14" fill="#c9d6f7"/><text x="45" y="81">Role · KBTU student</text>
+  <rect x="40" y="92" width="330" height="40" fill="#ddd"/><text x="45" y="117" font-size="18">H1 — First Last name</text>
+  <rect x="40" y="140" width="330" height="44" fill="#eee"/><text x="45" y="165">Lead: 2–3 lines about me</text>
+  <rect x="40" y="200" width="100" height="28" rx="14" fill="#4169E1"/><text x="55" y="218" fill="#fff">Contact</text>
+  <rect x="150" y="200" width="110" height="28" rx="14" fill="none" stroke="#999"/><text x="162" y="218">Projects</text>
+  <rect x="420" y="60" width="240" height="300" rx="12" fill="#ddd" stroke="#999"/>
+  <line x1="420" y1="60" x2="660" y2="360" stroke="#bbb"/><line x1="660" y1="60" x2="420" y2="360" stroke="#bbb"/>
+  <text x="540" y="214" text-anchor="middle">Photo 4:5</text>
+  <!-- about -->
+  <line x1="40" y1="390" x2="680" y2="390" stroke="#ccc"/>
+  <text x="40" y="415" font-weight="bold" font-size="15">H2 About</text>
+  <rect x="40" y="425" width="380" height="70" fill="#eee"/><text x="45" y="460">Text, 2 paragraphs</text>
+  <rect x="460" y="425" width="220" height="20" fill="#e8eefc"/><rect x="460" y="450" width="220" height="20" fill="#e8eefc"/><rect x="460" y="475" width="220" height="20" fill="#e8eefc"/>
+  <text x="470" y="439">Figure + caption ×3</text>
+  <!-- experience -->
+  <line x1="40" y1="520" x2="680" y2="520" stroke="#ccc"/>
+  <text x="40" y="545" font-weight="bold" font-size="15">H2 Experience</text>
+  <g><rect x="40" y="555" width="100" height="14" fill="#eee"/><rect x="160" y="555" width="520" height="40" fill="#eee"/></g>
+  <g><rect x="40" y="605" width="100" height="14" fill="#eee"/><rect x="160" y="605" width="520" height="40" fill="#eee"/></g>
+  <text x="45" y="566">period</text><text x="165" y="580">role · company + bullets</text>
+  <!-- projects -->
+  <line x1="40" y1="665" x2="680" y2="665" stroke="#ccc"/>
+  <text x="40" y="690" font-weight="bold" font-size="15">H2 Projects</text>
+  <rect x="40" y="700" width="200" height="90" rx="8" fill="none" stroke="#999"/>
+  <rect x="260" y="700" width="200" height="90" rx="8" fill="none" stroke="#999"/>
+  <rect x="480" y="700" width="200" height="90" rx="8" fill="none" stroke="#999"/>
+  <text x="50" y="720">tag / name / text / stack chips</text>
+  <!-- rest -->
+  <line x1="40" y1="810" x2="680" y2="810" stroke="#ccc"/>
+  <text x="40" y="832" font-weight="bold" font-size="15">H2 Skills → Education → Interests</text>
+  <line x1="40" y1="850" x2="680" y2="850" stroke="#ccc"/>
+  <text x="40" y="872" font-weight="bold" font-size="15">H2 Contact</text>
+  <rect x="40" y="882" width="300" height="60" fill="#eee"/><text x="45" y="905">Text, e-mail, GitHub button</text>
+  <rect x="380" y="882" width="300" height="20" fill="none" stroke="#999"/><text x="385" y="896">Name</text>
+  <rect x="380" y="908" width="300" height="34" fill="none" stroke="#999"/><text x="385" y="922">Message</text>
+  <rect x="380" y="948" width="80" height="20" rx="10" fill="#4169E1"/>
+  <rect x="0" y="975" width="720" height="25" fill="#f3f3f3"/><text x="20" y="991">© Name</text><text x="620" y="991">Back to top ↑</text>
+</svg>

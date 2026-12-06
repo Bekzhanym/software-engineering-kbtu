@@ -1,0 +1,16 @@
+flowchart LR
+  subgraph Browser["Browser"]
+    main["main.tsx"] --> App["App.tsx<br/>page sections"]
+    App --> Ctx["I18nContext<br/>{lang, t, setLang}"]
+    App --> Header["Header.tsx<br/>navigation, menu, languages"]
+    App --> Form["ContactForm.tsx<br/>validation"]
+    App --> Icon["GitHubIcon.tsx"]
+    Header --> Ctx
+    Form --> Ctx
+    Form --> Mailto["lib/mailto.ts<br/>buildMailto, openUrl"]
+    Ctx --> I18n["i18n/index.ts<br/>detectLang, applyLang, saveLang"]
+    I18n --> Dicts["i18n/kk.ts · ru.ts · en.ts<br/>Dict type"]
+    App --> Data["data.ts<br/>stack, skills, e-mail, GitHub"]
+    App --> Assets["assets/photo.webp, photo-480.webp<br/>Manrope (cyrillic-ext)"]
+  end
+  Mailto -.->|mailto:| MailClient["Mail app"]

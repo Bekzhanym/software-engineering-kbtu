@@ -1,0 +1,12 @@
+flowchart LR
+  subgraph Dev["Developer machine"]
+    src["Source code<br/>React + TS"] -->|npm run build| dist["dist/<br/>index.html, assets/, .htaccess, 404.html"]
+    dist -->|zip| zip["site.zip"]
+    src -->|git push| gh["GitHub<br/>repository"]
+  end
+  subgraph IF["InfinityFree (Apache, free)"]
+    fm["File Manager<br/>Upload & Unzip"] --> htdocs["htdocs/<br/>static files"]
+    ht[".htaccess<br/>UTF-8 · 404 · HTTPS · CSP · cache"] --- htdocs
+  end
+  zip -->|uploaded manually by the owner| fm
+  user["Visitor<br/>PC / phone"] -->|"HTTPS, shared *.freedev.app certificate<br/>24b031914.freedev.app"| htdocs

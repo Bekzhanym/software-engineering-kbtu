@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="760" viewBox="0 0 420 760" font-family="Arial, sans-serif" font-size="12">
+  <!-- closed -->
+  <text x="100" y="16" text-anchor="middle">Phone 360 px</text>
+  <rect x="10" y="24" width="180" height="720" rx="12" fill="#fff" stroke="#999"/>
+  <rect x="10" y="24" width="180" height="32" fill="#f3f3f3" stroke="#999"/>
+  <text x="18" y="45" font-weight="bold">БМ.</text>
+  <rect x="62" y="31" width="80" height="18" rx="9" fill="none" stroke="#4169E1"/><text x="68" y="44" font-size="10">ҚАЗ РУС ENG</text>
+  <rect x="150" y="30" width="30" height="20" rx="4" fill="none" stroke="#999"/><text x="157" y="44">≡</text>
+  <rect x="20" y="70" width="160" height="10" fill="#c9d6f7"/>
+  <rect x="20" y="86" width="160" height="30" fill="#ddd"/><text x="25" y="106">H1 Name</text>
+  <rect x="20" y="122" width="160" height="40" fill="#eee"/><text x="25" y="146">Lead</text>
+  <rect x="20" y="170" width="90" height="24" rx="12" fill="#4169E1"/>
+  <rect x="20" y="200" width="110" height="24" rx="12" fill="none" stroke="#999"/>
+  <rect x="20" y="236" width="150" height="190" rx="10" fill="#ddd" stroke="#999"/><text x="95" y="335" text-anchor="middle">Photo</text>
+  <text x="20" y="450" font-weight="bold">H2 About</text>
+  <rect x="20" y="458" width="160" height="50" fill="#eee"/>
+  <rect x="20" y="514" width="160" height="18" fill="#e8eefc"/><rect x="20" y="536" width="160" height="18" fill="#e8eefc"/>
+  <text x="20" y="575" font-weight="bold">H2 Experience</text>
+  <rect x="20" y="583" width="160" height="10" fill="#eee"/><rect x="20" y="597" width="160" height="40" fill="#eee"/>
+  <text x="20" y="660" font-weight="bold">H2 Projects</text>
+  <rect x="20" y="668" width="160" height="66" rx="8" fill="none" stroke="#999"/><text x="28" y="690">one-column card</text>
+  <!-- open menu -->
+  <text x="320" y="16" text-anchor="middle">Menu open</text>
+  <rect x="230" y="24" width="180" height="320" rx="12" fill="#fff" stroke="#999"/>
+  <rect x="230" y="24" width="180" height="32" fill="#f3f3f3" stroke="#999"/>
+  <text x="238" y="45" font-weight="bold">БМ.</text>
+  <rect x="370" y="30" width="30" height="20" rx="4" fill="none" stroke="#4169E1"/><text x="380" y="44">×</text>
+  <rect x="230" y="56" width="180" height="230" fill="#fff" stroke="#ccc"/>
+  <text x="245" y="82">About</text><text x="245" y="112">Experience</text><text x="245" y="142">Projects</text>
+  <text x="245" y="172">Skills</text><text x="245" y="202">Education</text><text x="245" y="232">Interests</text><text x="245" y="262">Contact</text>
+  <text x="240" y="310" font-size="10">Esc or choosing an item closes it</text>
+</svg>

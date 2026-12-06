@@ -1,0 +1,32 @@
+sequenceDiagram
+  actor U as Visitor
+  participant B as Browser
+  participant A as App (React)
+  participant I as i18n (detectLang / applyLang / saveLang)
+  participant S as localStorage
+
+  U->>B: Opens https://24b031914.freedev.app/?lang=ru
+  B->>A: Loads index.html + JS
+  A->>I: detectLang()
+  I->>B: Reads ?lang= from the URL
+  alt valid ?lang=
+    I-->>A: "ru"
+  else missing or invalid
+    I->>S: getItem("lang")
+    alt choice saved
+      S-->>I: "kk" / "ru" / "en"
+    else nothing saved
+      I->>B: navigator.languages
+      I-->>A: match, or "kk" by default
+    end
+  end
+  A->>I: applyLang(lang)
+  I->>B: html lang, title, meta description, og:*
+  I->>B: history.replaceState(?lang=)
+  Note over I,S: a guessed language or a ?lang= link is not saved
+  U->>A: Clicks "ENG"
+  A->>I: saveLang("en")
+  I->>S: setItem("lang", "en") — explicit choice only
+  A->>A: setLangState("en") — texts re-render
+  A->>I: applyLang("en")
+  I->>B: Updates lang, title, meta, URL

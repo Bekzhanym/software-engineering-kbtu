@@ -1,0 +1,13 @@
+flowchart TD
+  root["/ (single page, ?lang=kk|ru|en)"]
+  root --> hero["#top — Hero: name, role, photo"]
+  root --> about["#about — About"]
+  root --> exp["#experience — Experience"]
+  root --> proj["#projects — Projects (11)"]
+  root --> skills["#skills — Skills"]
+  root --> edu["#education — Education: KBTU, school, achievements, languages"]
+  root --> int["#interests — Interests and activities"]
+  root --> contact["#contact — Contact: e-mail, GitHub, form"]
+  e404["/404.html — 404 page (kk/ru/en)"]
+  contact -.->|mailto:| mail["Visitor's mail app"]
+  contact -.->|https| gh["github.com/Bekzhanym"]
